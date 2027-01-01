@@ -19,7 +19,7 @@ dependencies = ["voluptuous"]
 dev = [
   "pytest==9.2.0",
   "ruff==0.17.8",
-  "mypy==2.4.1",
+  "mypy==2.5.0",
   "voluptuous==0.16.0", # for type information
 ]
 
